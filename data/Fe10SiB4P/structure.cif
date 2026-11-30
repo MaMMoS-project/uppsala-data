@@ -1,0 +1,63 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Fe20 Si2 B8 P2'
+_cell_length_a                         5.489880
+_cell_length_b                         5.489880
+_cell_length_c                         10.250143
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      90.000000
+_cell_volume                           308.926787
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Fe1        1.0     0.500000     0.500000     0.754447    Uiso  ? Fe
+   Fe2        1.0     0.833634     0.325156     0.112892    Uiso  ? Fe
+   Fe3        1.0     0.674844     0.833634     0.112892    Uiso  ? Fe
+   Fe4        1.0     0.674844     0.166366     0.887108    Uiso  ? Fe
+   Fe5        1.0     0.325156     0.833634     0.887108    Uiso  ? Fe
+   Fe6        1.0     0.166366     0.325156     0.887108    Uiso  ? Fe
+   Fe7        1.0     0.833634     0.674844     0.887108    Uiso  ? Fe
+   Fe8        1.0     0.325156     0.166366     0.112892    Uiso  ? Fe
+   Fe9        1.0     0.500000     0.500000     0.245553    Uiso  ? Fe
+   Fe10       1.0     0.166366     0.674844     0.112892    Uiso  ? Fe
+   Fe11       1.0     0.000000     0.000000     0.254447    Uiso  ? Fe
+   Fe12       1.0     0.333634     0.825156     0.612892    Uiso  ? Fe
+   Fe13       1.0     0.174844     0.333634     0.612892    Uiso  ? Fe
+   Fe14       1.0     0.174844     0.666366     0.387108    Uiso  ? Fe
+   Fe15       1.0     0.825156     0.333634     0.387108    Uiso  ? Fe
+   Fe16       1.0     0.666366     0.825156     0.387108    Uiso  ? Fe
+   Fe17       1.0     0.333634     0.174844     0.387108    Uiso  ? Fe
+   Fe18       1.0     0.825156     0.666366     0.612892    Uiso  ? Fe
+   Fe19       1.0     0.000000     0.000000     0.745553    Uiso  ? Fe
+   Fe20       1.0     0.666366     0.174844     0.612892    Uiso  ? Fe
+   Si1        1.0     0.500000     0.500000     0.000000    Uiso  ? Si
+   Si2        1.0     0.000000     0.000000     0.500000    Uiso  ? Si
+   B1         1.0     0.381359     0.118641     0.750000    Uiso  ? B
+   B2         1.0     0.118641     0.618641     0.750000    Uiso  ? B
+   B3         1.0     0.118641     0.381359     0.250000    Uiso  ? B
+   B4         1.0     0.881359     0.381359     0.750000    Uiso  ? B
+   B5         1.0     0.881359     0.618641     0.250000    Uiso  ? B
+   B6         1.0     0.618641     0.118641     0.250000    Uiso  ? B
+   B7         1.0     0.618641     0.881359     0.750000    Uiso  ? B
+   B8         1.0     0.381359     0.881359     0.250000    Uiso  ? B
+   P1         1.0     0.000000     0.000000     0.000000    Uiso  ? P
+   P2         1.0     0.500000     0.500000     0.500000    Uiso  ? P
+
