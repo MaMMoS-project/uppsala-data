@@ -1,0 +1,136 @@
+ History
+    Start runs srun -n 256 rspt 1.00e-13 99 on nid001262, Wed Jun 17 13:15:16 2026
+1781694916
+   user time:  0 hr  5 min 36 sec
+ system time:  0 hr  0 min  4 sec
+    Start runs srun -n 256 rspt 1.00e-13 99 on nid001386, Wed Jun 17 13:41:57 2026
+1781696517
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    0 1.56E-03 ( 1.20E+00)     18.0177087        -26,955.800 733 350
+@      1000.03934 -26955.8007333506
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.946 401 34     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         1.7969314        -0.3129843         0.0000000
+   user time:  0 hr  8 min  1 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    1 9.59E-04 ( 1.12E+00)     22.0121960        -26,959.359 317 682
+@      1000.03934 -26959.3593176824
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.908 944 30     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.8539106        -0.2964497         0.0000000
+   user time:  0 hr  7 min 50 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    2 6.96E-04 ( 1.01E+00)     22.1123391        -26,960.888 605 130
+@      1000.03934 -26960.8886051298
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.869 532 23     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.7008912        -0.2443701         0.0000000
+   user time:  0 hr  7 min 47 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    3 3.89E-04 ( 7.41E-01)     22.5082889        -26,962.212 703 060
+@      1000.03934 -26962.2127030602
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.788 938 67     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.2145477        -0.1394674         0.0000000
+   user time:  0 hr  7 min 57 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    4 3.17E-04 ( 6.20E-01)     22.7259110        -26,962.278 623 847
+@      1000.03934 -26962.2786238471
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.778 956 00     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.1827454        -0.1187499         0.0000000
+   user time:  0 hr  8 min  1 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    5 2.07E-04 ( 3.86E-01)     22.7595933        -26,962.239 917 050
+@      1000.03934 -26962.2399170499
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.771 576 75     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.2548009        -0.0823816         0.0000000
+   user time:  0 hr  8 min  3 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    6 6.52E-05 ( 1.22E-01)     22.6350274        -26,962.323 580 960
+@      1000.03934 -26962.3235809601
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.783 034 38     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.1419025        -0.0435558         0.0000000
+   user time:  0 hr  8 min 10 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    7 9.39E-07 ( 1.16E-03)     22.4349472        -26,962.354 790 227
+@      1000.03934 -26962.3547902275
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.794 347 76     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.0456007         0.0067697         0.0000000
+   user time:  0 hr  8 min  6 sec
+ system time:  0 hr  0 min  4 sec
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e    8 7.55E-07 ( 1.04E-03)     22.4520786        -26,962.355 610 975
+@      1000.03934 -26962.3556109749
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.794 729 23     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.0381240         0.0058426         0.0000000
+   user time:  0 hr  8 min  7 sec
+ system time:  0 hr  0 min  4 sec
+    Start runs srun -n 256 rspt 1.00e-13 99 on nid001888, Tue Nov  3 10:03:06 2026
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e   30 1.16E-14 ( 8.27E-12)     22.7097981        -26,962.357 766 757
+@      1000.03934 -26962.3577667576
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.797 843 46     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.0006242         0.0000008         0.0000000
+   user time:  0 hr  7 min 56 sec
+ system time:  0 hr  0 min  4 sec
+    end runs, Tue Nov  3 13:01:11 2026
+
+    Start runs srun -n 128 rspt 1.00e-10 99 on nid001335, Thu Nov 19 11:54:10 2026
+1795085650
+    Start runs srun -n 128 rspt 1.00e-10 99 on nid001235, Thu Nov 19 11:56:48 2026
+   user time:  0 hr 17 min 27 sec
+ system time:  0 hr  0 min  9 sec
+    end runs, Thu Nov 19 12:14:28 2026
+
+    Start runs srun -n 128 rspt 1.00e-10 99 on nid001444, Fri Nov 20 11:53:32 2026
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e   33 7.85E-11 ( 1.04E-07)     22.2586878        -26,962.357 662 652
+@      1000.03934 -26962.3576626519
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.797 830 70     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.0006242        -0.0000295        -0.0000000
+   user time:  0 hr 25 min 32 sec
+ system time:  0 hr  0 min  9 sec
+    end runs, Fri Nov 20 13:10:56 2026
+
+    Start runs srun -n 128 rspt 1.00e-13 99 on nid001175, Fri Nov 20 14:11:01 2026
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e   43 8.84E-14 ( 3.95E-11)     22.2589920        -26,962.357 663 698
+@      1000.03934 -26962.3576636983
+                   EF    Q(max)      MixR  spin mix       SCALE
+         0.797 838 73     0.000     0.050     0.100   8.9019907
+               dvr            R(dvi)            I(dvi)
+         0.0006242         0.0000007         0.0000000
+   user time:  0 hr 25 min 43 sec
+ system time:  0 hr  0 min 10 sec
+    end runs, Fri Nov 20 18:29:53 2026
+
+    Start runs srun -n 128 rspt 1.00e-13 99 on nid001116, Tue Dec  1 17:28:52 2026
+   user time:  0 hr 17 min 19 sec
+ system time:  0 hr  0 min 10 sec
+    end runs, Tue Dec  1 17:46:26 2026
+
