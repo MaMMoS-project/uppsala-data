@@ -1,0 +1,30 @@
+ History
+    Start runs mpprun -np 120 ./rspt 1.00e-13 99 on n657, Fri Feb  4 18:07:16 2022
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e   33 7.39E-14 ( 1.28E-11)     3.35291241       -6,935.452 476 896 6
+@      378.016829 -6935.45247689654
+                   EF    Q(max)      MixR  spin mix       SCALE
+          1.057 402 6     0.000     0.050     0.100   5.7900098
+               dvr            R(dvi)            I(dvi)
+         0.1297341        -0.0000039        -0.0000000
+   user time:  0 hr  0 min 31 sec
+ system time:  0 hr  0 min  1 sec
+    end runs, Fri Feb  4 18:28:17 2022
+
+    Start runs mpprun -np 120 ./rspt 1.00e-13 99 on n74, Thu Feb 20 18:25:13 2025
+  Iter   <f**2>   (<fe**2>)         Moment                          E
+e   35 3.25E-14 ( 1.00E-11)     3.37099811       -6,935.452 101 997 4
+@      378.016829 -6935.45210199737
+                   EF    Q(max)      MixR  spin mix       SCALE
+          1.057 197 8     0.000     0.050     0.100   5.7900098
+               dvr            R(dvi)            I(dvi)
+         0.1297528        -0.0000014        -0.0000000
+   user time:  0 hr  0 min 31 sec
+ system time:  0 hr  0 min  1 sec
+    end runs, Thu Feb 20 18:46:44 2025
+
+    Start runs mpprun -np 120 ./rspt 1.00e-13 99 on n652, Thu Feb 20 18:58:48 2025
+   user time:  0 hr  0 min 23 sec
+ system time:  0 hr  0 min  0 sec
+    end runs, Thu Feb 20 18:59:17 2025
+
