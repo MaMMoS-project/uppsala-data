@@ -1,0 +1,19 @@
+# mammos csv v3
+#----------------------------------------
+# Temperature-dependent quantities computed with UppASD
+#----------------------------------------
+ThermodynamicTemperature,SpontaneousMagnetization,SpontaneousMagneticPolarization,HelmholtzEnergy,IsochoricHeatCapacity,MagneticSusceptibility,BinderCumulant
+,,,,Computed as derivative dE/dT.,,
+https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f,https://w3id.org/emmo/domain/magnetic-materials#EMMO_032731f8-874d-5efb-9c9d-6dafaa17ef25,https://w3id.org/emmo/domain/magnetic-materials#EMMO_db6f7b13-1f1d-584f-9d73-47939b86a7cd,https://w3id.org/emmo#EMMO_262d4582_15b9_4685_b693_24f8e9ead98d,https://w3id.org/emmo#EMMO_8fc576e1_3984_402b_a548_be921b4e1bf4,https://w3id.org/emmo#EMMO_e59eb557_3a0f_4532_9984_deed22f94952,https://w3id.org/emmo/domain/magnetic-materials#EMMO_a3596efd-1d89-5253-8ddc-000bfadc4201
+K,kA / m,T,eV,eV / K,,
+T,Ms,Js,E,Cv,chi,U_L
+2.0,568.3,0.714,-0.54018,0.000481,0.000323,0.666667
+100.0,542.0,0.681,-0.493052,0.000479,0.000222,0.666664
+500.0,384.0,0.483,-0.304827,0.000575,0.002613,0.666377
+700.0,217.8,0.274,-0.179295,0.000824,0.015198,0.659641
+730.0,153.2,0.193,-0.153681,0.000893,0.048898,0.628218
+735.0,134.5,0.169,-0.149185,0.000922,0.072959,0.5971
+738.0,132.0,0.166,-0.146376,0.000888,0.047299,0.613899
+740.0,125.4,0.158,-0.144665,0.000877,0.043483,0.609686
+742.0,118.5,0.149,-0.142868,0.000916,0.052491,0.592996
+745.0,107.5,0.135,-0.140039,0.000943,0.053526,0.571678
