@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Mn4CrB8Mo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.08589650
+_cell_length_b   12.61887184
+_cell_length_c   13.32768033
+_cell_angle_alpha   18.77018756
+_cell_angle_beta   76.61222120
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn4CrB8Mo
+_chemical_formula_sum   'Mn4 Cr1 B8 Mo1'
+_cell_volume   115.96422067
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  B  B0  1  0.00000000  0.35809083  -0.00000000  1
+  B  B1  1  0.00000000  0.64190917  -0.00000000  1
+  B  B2  1  0.00000000  0.35010740  0.50000000  1
+  B  B3  1  0.00000000  0.64989260  0.50000000  1
+  B  B4  1  0.50000000  0.92701696  -0.00000000  1
+  B  B5  1  0.50000000  0.07298304  -0.00000000  1
+  B  B6  1  0.50000000  0.93232238  0.50000000  1
+  B  B7  1  0.50000000  0.06767762  0.50000000  1
+  Mn  Mn8  1  -0.00000000  0.18888744  0.00000000  1
+  Mn  Mn9  1  -0.00000000  0.81111256  0.00000000  1
+  Mn  Mn10  1  -0.00000000  0.18213265  0.50000000  1
+  Mn  Mn11  1  -0.00000000  0.81786735  0.50000000  1
+  Cr  Cr12  1  0.50000000  0.50000000  -0.00000000  1
+  Mo  Mo13  1  0.50000000  0.50000000  0.50000000  1
