@@ -1,14 +1,15 @@
 [workspace]
-authors = ["Martin Lang"]
+authors = ["Alena Vishina", "Nur Hasan", "Martin Lang", "Hans Fangohr", "Heike Herper"]
 channels = ["conda-forge"]
 name = "uppsala-data"
 platforms = ["linux-64", "osx-arm64"]
-version = "0.1.0"
+version = "1.0.0"
 
 [tasks]
 
 [dependencies]
 python = "==3.11"
+towncrier = "*"
 
 [pypi-dependencies]
-mammos-parser = { git = "https://github.com/mammos-project/mammos-parser.git" }
+mammos-parser = "==0.2.0"
