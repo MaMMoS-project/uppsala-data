@@ -1,11 +1,12 @@
-# mammos csv v3
+# mammos csv v4
 #----------------------------------------
 # Temperature-dependent quantities computed with UppASD
 #----------------------------------------
-ThermodynamicTemperature,SpontaneousMagnetization,SpontaneousMagneticPolarization,HelmholtzEnergy,IsochoricHeatCapacity,MagneticSusceptibility,BinderCumulant
-,,,,Computed as derivative dE/dT.,,
-https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f,https://w3id.org/emmo/domain/magnetic-materials#EMMO_032731f8-874d-5efb-9c9d-6dafaa17ef25,https://w3id.org/emmo/domain/magnetic-materials#EMMO_db6f7b13-1f1d-584f-9d73-47939b86a7cd,https://w3id.org/emmo#EMMO_262d4582_15b9_4685_b693_24f8e9ead98d,https://w3id.org/emmo#EMMO_8fc576e1_3984_402b_a548_be921b4e1bf4,https://w3id.org/emmo#EMMO_e59eb557_3a0f_4532_9984_deed22f94952,https://w3id.org/emmo/domain/magnetic-materials#EMMO_a3596efd-1d89-5253-8ddc-000bfadc4201
-K,kA / m,T,eV,eV / K,,
+#ThermodynamicTemperature,SpontaneousMagnetization,SpontaneousMagneticPolarization,HelmholtzEnergy,IsochoricHeatCapacity,MagneticSusceptibility,BinderCumulant
+#,,,,Computed as derivative dE/dT.,,
+#https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6,https://w3id.org/emmo/domain/magnetic-materials/0.0.6
+#https://w3id.org/emmo#EMMO_affe07e4_e9bc_4852_86c6_69e26182a17f,https://w3id.org/emmo/domain/magnetic-materials#MagMO_032731f8-874d-5efb-9c9d-6dafaa17ef25,https://w3id.org/emmo/domain/magnetic-materials#MagMO_db6f7b13-1f1d-584f-9d73-47939b86a7cd,https://w3id.org/emmo#EMMO_262d4582_15b9_4685_b693_24f8e9ead98d,https://w3id.org/emmo#EMMO_8fc576e1_3984_402b_a548_be921b4e1bf4,https://w3id.org/emmo#EMMO_e59eb557_3a0f_4532_9984_deed22f94952,https://w3id.org/emmo/domain/magnetic-materials#MagMO_a3596efd-1d89-5253-8ddc-000bfadc4201
+#K,kA / m,T,eV,eV / K,,
 T,Ms,Js,E,Cv,chi,U_L
 0.0,565.1,0.71,-1.1366,0.001382,0.005073,0.666667
 10.0,559.9,0.704,-1.122775,0.001387,9e-06,0.666667
